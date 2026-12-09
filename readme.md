@@ -92,17 +92,17 @@ ffb634e4e07312a75af761f5d83f310c2f10774ebfdc947715b009b146049ef6  MicrosoftEdge_
 
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
-| **x86** | `161.0.4452.0` | 233.01 MB | `1fcbb70f6b4f6c1b...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/248e7c32-56cb-48dc-b04a-02a2fa03a299?P1=1797378431&P2=404&P3=2&P4=XJ%2bYjzlQeF3fchVkqTEM4Xfi7YLfN6M6RYt0pIgWtd38ByZQwuH7iOsbpRzaItNjxMBVZ2d4JJjni0yvuQdpAA%3d%3d) |
-| **x64** | `161.0.4452.0` | 274.61 MB | `e3b851eb1a8d094d...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/19831cb3-3d6a-4fa1-b369-6fbc70b400db?P1=1797378431&P2=404&P3=2&P4=DHqGrefiz4WOpsntn8jJfTjBa0WHIJmWDRnLmgvyc%2fLyj0n%2fRCG4On50HJInZkMnF56iHHeR1i7qd9fsyO3VgA%3d%3d) |
-| **ARM64** | `161.0.4452.0` | 263.41 MB | `541fa4547326d1ba...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/68e0bc5a-a8cc-478c-98ea-6e8522df6594?P1=1797378431&P2=404&P3=2&P4=NoUEtrHl0Cf9C6YsnViMBItgWCos7PGZXLpj4vIEVFlFxY%2bcDEeWWX2Q5bf%2f%2bPALBDVxZEXlikbNlkQwz4%2bvSA%3d%3d) |
+| **x86** | `161.0.4453.0` | 233 MB | `11e880cfc8ee0f93...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5ea40c32-f0e3-4ddc-98b6-4074d5a8db3b?P1=1797422358&P2=404&P3=2&P4=gCHSZwRU2hRYQD6nw%2bwJ1Fs%2baDMW%2bCbDqFNjwAPwaeIg%2frZCUSuL1kQxqfrYXU23nexVV%2bmBL7KXsimsLKj9Tg%3d%3d) |
+| **x64** | `161.0.4453.0` | 274.59 MB | `0544f66c7c70a657...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/180deffd-f522-4631-913b-5927bb60eabb?P1=1797422359&P2=404&P3=2&P4=HS8ZWG0iqaioGMwqNsaKeFW1Pl10fQLLPaigVczcPEthwLUEV0YmEd5C4u%2fgPXa3jLa7nxDs3B3JutTo2A%2fLJg%3d%3d) |
+| **ARM64** | `161.0.4453.0` | 263.55 MB | `8c6a53afb3a4da0d...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5985a990-964d-43a2-a048-e6f66499c6f2?P1=1797422359&P2=404&P3=2&P4=QuqZuUJz9or7EamS0ORx1RRcVaLryKAB%2bjl1W0ilN3NNXZRpSxnXzf4NxGWEhaZcYenqf1%2fkS%2f0yZ28MM1XjSQ%3d%3d) |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
 
 ```
-1fcbb70f6b4f6c1baf20439dfde594819c3e509d850a4a1e9e8556d9ab3a4692  MicrosoftEdge_X86_161.0.4452.0.exe
-e3b851eb1a8d094d904d03f3e4b61668b0ffcafc62cb07fa88baa5027f8f3aab  MicrosoftEdge_X64_161.0.4452.0.exe
-541fa4547326d1ba0bc2015224dacce7b65b65504f6bfb75aa08cba6e4080f1b  MicrosoftEdge_ARM64_161.0.4452.0.exe
+11e880cfc8ee0f939ad084fa0fa6788140ad9d2dd5b7c31aee918740c196984a  MicrosoftEdge_X86_161.0.4453.0.exe
+0544f66c7c70a6576f74163b15bcf795574aef29a7ac0648718425fe5b837855  MicrosoftEdge_X64_161.0.4453.0.exe
+8c6a53afb3a4da0dad82fa6c688427c38093048a41ba58b0725feadefdd9b655  MicrosoftEdge_ARM64_161.0.4453.0.exe
 ```
 
 </details>
