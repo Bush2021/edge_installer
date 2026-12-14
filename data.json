@@ -73,7 +73,7 @@
     },
     "msedge-dev-win-x86": {
         "file_name": "MicrosoftEdge_X86_161.0.4451.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e8f53a2a-c218-4c83-9f98-1a5189bb5583?P1=1797478844&P2=404&P3=2&P4=OJV%2faWHBZ15grKZOKpjjIZcvTyBP%2fCZmzGxEYORteCF9600JU4srYbhukCJa9Dl4WCHq3SWPrGLw135E3%2f%2b%2f0A%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e8f53a2a-c218-4c83-9f98-1a5189bb5583?P1=1797832462&P2=404&P3=2&P4=SlnGhTjBfuiz7GzI%2fgI3Txr82%2fJHWeeeg32aDqQX7%2f9W74VTVBQMgf4b9bRZmYH%2f7XorJ1ELTCZ8n%2fSlxZYx%2bw%3d%3d",
         "size_in_bytes": 244109192,
         "Sha1": "XKHpGWFtdWUKpwr60PSJZHVTlI8=",
         "Sha256": "ca563bc4d024e96d39b354adc52d1cf7e6a9041682caf48edb378f9eaeb93de6",
@@ -81,7 +81,7 @@
     },
     "msedge-dev-win-x64": {
         "file_name": "MicrosoftEdge_X64_161.0.4451.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3d12f20e-eedc-4f96-a889-640a0b59dd31?P1=1797478844&P2=404&P3=2&P4=CCZBn52EjpmbIKo9zTrQMPvhjtG%2fRwSwsKltNCYNLivZcQ1nfXk1KBs94MX9%2byp1GB6%2bYYr3jdxs9DPPo4Hgbg%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3d12f20e-eedc-4f96-a889-640a0b59dd31?P1=1797832462&P2=404&P3=2&P4=GarrpgjNOrTuDPakLLrL2z5qsmu3vuw3LnAjjKZLZjDVV8eDQZ9RTbNYK4xd6fdT7fdgHy5TnOzWu64P%2fbxNAw%3d%3d",
         "size_in_bytes": 287905672,
         "Sha1": "0HiTpHUP+wgVqdc7/3FAOa/MpVA=",
         "Sha256": "83269d1997f2da613bfa9b25213864f42ccfc715983ab5500b775a8228b60931",
@@ -89,7 +89,7 @@
     },
     "msedge-dev-win-ARM64": {
         "file_name": "MicrosoftEdge_ARM64_161.0.4451.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/34ca2fd6-f3c9-46e4-b47e-e95163decdbd?P1=1797478845&P2=404&P3=2&P4=SE7Kx4oMOyYryFWyp6LjLBmWlyoZGS0jjj4dskBqbUHpKyqiWN2ALMflKHH%2fZTNkes2rnK%2fUjv7wRV6nwktcQw%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/34ca2fd6-f3c9-46e4-b47e-e95163decdbd?P1=1797832463&P2=404&P3=2&P4=dDT4ERBfC4pZ2xVrj8QgDGhL0hYc%2fBi1KpiTvjedC0AhfqX1k8qNsrzbanx9L6WaoayI3qiByZrdc1Hn91qQsg%3d%3d",
         "size_in_bytes": 276202848,
         "Sha1": "IViKMLvAOARYbkn++ablgvQcKT8=",
         "Sha256": "48778238547e75a9a12a8e325854396bc36f78b54ca24f2a6356d0cec7f693fd",
