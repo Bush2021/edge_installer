@@ -94,7 +94,7 @@ e28d5aced52016df826c06ca2ee2b126fa6c490576251c9f39a8202e682f3a32  MicrosoftEdge_
 |--------------|---------|------|---------|----------|
 | **x86** | `162.0.4479.0` | 184.2 MB | `d9c61e59ba93d3cb...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d89bb1e2-bbb3-4ac0-b170-89a66be17153?P1=1798505996&P2=404&P3=2&P4=juxXAclXgSQZ4tb7If%2fVlrp36Mer5TjqqAEPAyGr5lJ8erx%2bDIxJ8rmFR1clZLfreazUbruNPgy06R%2bSNphdVg%3d%3d) |
 | **x64** | `162.0.4479.0` | 279.39 MB | `ef9ef6e42b7851cf...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/12afdd85-1c0a-46f7-a7ec-a2490733d731?P1=1798505996&P2=404&P3=2&P4=eWwGhzDTbALC7sq0Eld5U4Y6JkINywL%2b0y4V3mvmtCTvzR%2fkvEF4ESFjzMah0uiC11kNmvJknia1zQcK6%2bws0w%3d%3d) |
-| **ARM64** | `162.0.4473.0` | 265.63 MB | `48aac24a6b21b66d...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/10663b11-3722-4c7b-b003-0efe4598aaf9?P1=1798246436&P2=404&P3=2&P4=YZlrtow1ugVWffZ2eEK%2bB8zv%2bSxkPzZi0FXeU7tqHm5d8qnDgE2VIeQ3ChjuhVjshVrl3shDoGYwTFO%2bjESpvg%3d%3d) |
+| **ARM64** | `162.0.4479.0` | 267.13 MB | `484ed9fb7de484af...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c2499fe9-e959-4596-9789-ebe9e9762858?P1=1798541287&P2=404&P3=2&P4=C0HC126JcOQS5GZ%2bvKLevekJybClsdij%2b5ilD%2fjBROHAFT5D7Blp33GBN5wd0A%2f8Q95Hu7Jt0IPkm%2fwAT%2fWTZA%3d%3d) |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
@@ -102,7 +102,7 @@ e28d5aced52016df826c06ca2ee2b126fa6c490576251c9f39a8202e682f3a32  MicrosoftEdge_
 ```
 d9c61e59ba93d3cbd726a51a5fe481538d9ddddbef919117dd19ae59b6ba8710  MicrosoftEdge_X86_162.0.4479.0.exe
 ef9ef6e42b7851cf245c3dd3024606e871a85db0f82d0aecc370d19c75a81361  MicrosoftEdge_X64_162.0.4479.0.exe
-48aac24a6b21b66df86b928e8205d45d44395ae3b5065ea45e5045afb51542d6  MicrosoftEdge_ARM64_162.0.4473.0.exe
+484ed9fb7de484af68cf18174fc093d5a61cbbb9af7baaca24eed5bbe2605c51  MicrosoftEdge_ARM64_162.0.4479.0.exe
 ```
 
 </details>
