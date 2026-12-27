@@ -97,7 +97,7 @@
     },
     "msedge-canary-win-x86": {
         "file_name": "MicrosoftEdge_X86_162.0.4482.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/74257277-07e9-4895-b68f-0c7f4ee217f0?P1=1798658300&P2=404&P3=2&P4=YTpbsMib43piFvohqVRGPtU2EplOWJ3UcIwsu%2bmNflFa2HVHEPH6PzuHWNyl7TogI4YJNRSeg0IU%2bSDYadBoNw%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/74257277-07e9-4895-b68f-0c7f4ee217f0?P1=1799006482&P2=404&P3=2&P4=BDXk%2fxVvInbFB3DbYFeEpG7FwvRM8w1j1WpO%2bU9XdB1btT%2bFSr7pnWaDm0mcMyYfFnZIeqZtSifpUm97m41bfQ%3d%3d",
         "size_in_bytes": 193386848,
         "Sha1": "lpe0wtu3FWUdw6nIOUVkJlwKk+A=",
         "Sha256": "5f9e5dcc505907ef955de382c9463ed8a1826e349d20de6213e100ba5df7d578",
@@ -105,7 +105,7 @@
     },
     "msedge-canary-win-x64": {
         "file_name": "MicrosoftEdge_X64_162.0.4482.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/23badd1d-8179-48f5-ae3b-8c7fbe790090?P1=1798658300&P2=404&P3=2&P4=Esilj9ToGLwoQgSOPsc6UgavbpYqxVnUOpft0Cv%2bcGr%2foCY5nUvcKfTsuhJ6zr3yIGWcugKzPZ3EfQ2H7K%2flTw%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/23badd1d-8179-48f5-ae3b-8c7fbe790090?P1=1799006482&P2=404&P3=2&P4=R%2f8r5Ux2rJkuBvLacOruvNTFMOFdpUOw9Yc47D2rJH5UqT%2bNvJ3VQu24OFifXMuxM7xpZ1cN15hVaGTHjwJ8wg%3d%3d",
         "size_in_bytes": 293526368,
         "Sha1": "aQgHvvOYUg3D6ht7X3HbXKYZ8aM=",
         "Sha256": "78ee930162cf05bf6d1d71c171f1d0a10f1cdcc2a8a415e20489e8b4abd7588c",
@@ -113,7 +113,7 @@
     },
     "msedge-canary-win-ARM64": {
         "file_name": "MicrosoftEdge_ARM64_162.0.4482.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/801b79d5-5f33-4b7a-ba6f-142149cf19db?P1=1798658300&P2=404&P3=2&P4=PyBgLaEZSm2bCzbbOXOTi2LSAU%2bI8xiq7aJgs5HAkWG19%2f9LhMjoSpOn1UzorPTJosc8ItWmagprAdOnkr6OWg%3d%3d",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/801b79d5-5f33-4b7a-ba6f-142149cf19db?P1=1799006482&P2=404&P3=2&P4=fQceY96N73SgIrWWscAQyU1DqU1zEtZQxsU9J83CSI1n5LoQUKSyrDMFMCZDrP0699er5O2mvaTa8yuh0HUPyg%3d%3d",
         "size_in_bytes": 280852832,
         "Sha1": "kpN0MxVjtTKoix7zxZTex3nW8bI=",
         "Sha256": "a375ee15147d6ee967a0e500d0e1540bbf49b3475b9d6ae9f92b0b9878187df1",
