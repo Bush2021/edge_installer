@@ -35,9 +35,9 @@ d6d2eba24b6cd976318eb28480d376ce0d386a15cc5557c24ab6ecd9ac220818  MicrosoftEdge_
 
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
-| **x86** | `109.0.1518.140` | 122.56 MB | `2b48ce3b304b7b9a...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1799065691&P2=404&P3=2&P4=intA4kQ8m8iAngbdghHxKb%2bSKviZympt3ufm%2f5T3HyKAsWk72hqVvHPlpBACbz8v34U%2bwcLjeQZ1tfY8EnR2WQ%3d%3d) |
-| **x64** | `109.0.1518.140` | 134.18 MB | `70d496873a0a1ca1...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1799065691&P2=404&P3=2&P4=gA0bXrratWtYPZ6hn9XVOgAev2XZfKn084JLjM5zm4jMuFmqqp70y1Eeg6TjINoNwcgjujSVGDq13A1BeJ2j0w%3d%3d) |
-| **ARM64** | `109.0.1518.140` | 132.08 MB | `5de04fdc41cdbac6...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/630083c1-24b5-4545-9b0b-0f35a727bf89?P1=1799065692&P2=404&P3=2&P4=AZ%2fO4Ao9pIx2%2f3doZvWN4cDAeUOjDKNcjkRBQCB7lLIYuCfbbStm75Up%2bFU8eyQINRXg%2bRoCQrdiH%2flmvIpXBQ%3d%3d) |
+| **x86** | `109.0.1518.140` | 122.56 MB | `2b48ce3b304b7b9a...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/d87a3bbd-7fe5-4ec3-b806-293cca78b363?P1=1799430206&P2=404&P3=2&P4=K1S0Xv73oq93fJMhKHxRoGJpxWsL48Yz8Apm2nAer6%2bluaUPh%2fA86B55n%2fk6zpgGa2cvucx90Cqu1h2%2b7BbPVg%3d%3d) |
+| **x64** | `109.0.1518.140` | 134.18 MB | `70d496873a0a1ca1...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c4084f3-1bed-4246-b8ed-206ccbe60e3c?P1=1799430206&P2=404&P3=2&P4=Bo4X59Kd8ySOMwq%2bqUaINthsB%2fOphcjYfAO5Ki%2bkd755OQy1UcM%2foO5FgDVc4UYysoGoL4OMNVuBvgYxGLSsOA%3d%3d) |
+| **ARM64** | `109.0.1518.140` | 132.08 MB | `5de04fdc41cdbac6...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/630083c1-24b5-4545-9b0b-0f35a727bf89?P1=1799430206&P2=404&P3=2&P4=VJb9os7kfE4B0uD1KrriBvTDMIvgWCnOOC%2fY8h0InqPVt3%2b%2b2hUAyHnxEt9FBBC5%2fyb6yrbDLzXvjSZynCJdsg%3d%3d) |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
